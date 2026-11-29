@@ -1,10 +1,24 @@
-<img src="header.svg" width="100%" alt="Priyanshu Katakwar · Software developer in Mumbai. I build search and developer tools.">
+<img src="terminal.svg" width="100%" alt="Hello, world. Priyanshu Katakwar · Software Development × Applied AI. Think. Build. Debug. Repeat.">
 
-[Portfolio ↗](https://priyanshu-k23.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/priyanshu-katakwar-a75196377/)
+<p align="center">
+  <a href="https://priyanshu-k23.github.io/"><img src="portfolio.svg" width="84" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/priyanshu-katakwar-a75196377/"><img src="linkedin.svg" width="84" alt="Linkedin"></a>
+  <a href="mailto:priyanshukatakwar@gmail.com"><img src="connect.svg" width="84" alt="Connect"></a>
+</p>
 
-I'm an Information Technology student at SIES Graduate School of Technology. I build software that helps people find things and understand what went wrong. My Android screenshot finder makes saved images searchable with OCR. In Python, I’ve worked on making SDK failures easier to diagnose.
+### <img src="section-1.svg" width="245" alt="01 / Developer Profile">
 
-### Selected work
+I'm an IT undergraduate at SIES Graduate School of Technology. I build Android and Python applications, from a screenshot finder that searches text inside images to developer tools that explain why an API call failed.
+
+---
+
+### <img src="section-2.svg" width="245" alt="02 / Engineering Toolkit">
+
+<img src="toolkit.svg" width="436" alt="Python, JavaScript, Kotlin, SQL, Git and AWS Cloud">
+
+---
+
+### <img src="section-3.svg" width="245" alt="03 / Featured Projects">
 
 **[Proofline Python SDK · Response diagnostics](https://github.com/Priyanshu-k23/sdk-python/pull/1)**  
 My contribution distinguishes malformed JSON from missing fields in both sync and async clients. Four regression tests reproduce the failures while keeping sensitive response data out of error messages.
@@ -15,11 +29,9 @@ A web project connecting donors, NGOs and volunteers. I designed separate workfl
 **[Smart Cyber Defense AI · Threat analysis](https://github.com/Priyanshu-k23/Smart-Cyber-Defense-ai)**  
 A team hackathon project exploring phishing, suspicious URLs and login activity. The goal was to give a user an explanation alongside a detection.
 
-### Tools I work with
+---
 
-<img src="https://skillicons.dev/icons?i=python,kotlin,js,html,css,git,linux&amp;theme=dark" width="300" alt="Python, Kotlin, JavaScript, HTML, CSS, Git and Linux">
-
-### GitHub activity
+### <img src="section-4.svg" width="245" alt="04 / GitHub Activity">
 
 <img src="activity.svg" width="100%" alt="GitHub statistics and an animated snake tracing my contribution calendar over the past year">
 
